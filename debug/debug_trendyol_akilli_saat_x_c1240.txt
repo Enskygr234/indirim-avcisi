@@ -1,0 +1,75 @@
+PATH /akilli-saat-x-c1240 LEN 1937116
+HEAD <!DOCTYPE html><html lang="tr-TR" dir="ltr" style="--text-primary:#f27a1a;--background-primary:#f27a1a;--icon-primary:#f27a1a;--action-primary:#f27a1a;--price-primary:#f27a1a;"><head><meta charset="utf-8"/><meta name="deployment" content="web-shell-core-54bc79b778-9vvc5"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="application-name" content="Trendyol"/><meta name="apple-mobile-web-app-title" content="Trendyol"/><meta name="msapplication-starturl" content="/"/><meta name="format-detection" content="telephone=no"/><meta name="theme-color" content="#F9F9F9"/><meta http-equiv="X-UA-Compatible" content="IE=Edge"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta property="og:type" content="website"/><base href="/"/><link rel="icon" href="/s/favicon.ico"/><meta property="al:ios:app_store_id" content="524362642"/><meta property="al:ios:app_name" content="Trendyol"/><meta property="al:android:package" content="trendyol.com"/><meta property="al:android:app_name" content="Trendyol.com"/><meta name="p:domain_verify" content="548cd34a2fc8e4ee8db87e3c477e2661"/><meta name="yandex-verification" content="3b0097905d68c5a3"/><meta property="og:site_name" content="Trendyol.com"/><meta property="fb:app_id" content="137649336305073"/><meta property="fb:page_id" content="234419707855"/><meta name="twitter:domain" content="trendyol.com"/><meta name="twitter:card" content="product"/><meta name="twit
+SCRIPT <script>
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" crossorigin="anonymous">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.dsmcdn.com/ring/ring-manager.js">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" data-domain-script="9f39d2ab-554a-4143-a486-c570be9822ac" data-document-language="true" def
+SCRIPT <script>
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/configs/www.trendyol.com.js">
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/public/js/eyeAble.js">
+SCRIPT <script puzzle-dependency="ty-library" src="https://cdn.dsmcdn.com/sfweb/static/library.7c850f77c9e7ae1ca588cf35b0416e6e.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="ty-libraryv2" src="https://cdn.dsmcdn.com/sfweb/static/libraryv2.9ed3c4aeb24b418a495eb7901f5950b5.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="sf-common-legacy" src="https://cdn.dsmcdn.com/sfweb/static/sf-common-legacy.20260106.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="react-19-2-6" src="https://cdn.dsmcdn.com/sfweb/static/react-19.2.6.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib" src="https://cdn.dsmcdn.com/sfweb/master/puzzle.min.3bd71db7e8d5c3a3.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib-config" type="text/javascript">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+WINVAR window["__single-search-result_preload-images__PROPS"]=
+WINVAR window._gcol =
+WINVAR window.getMergenInstance =
+WINVAR window.__initMergen=
+WINVAR window.getMergenInstance =
+WINVAR window["__PUZZLE_CONFIG_new-user-banner__"]=
+WINVAR window["__new-user-banner__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_single-search-result__"]=
+WINVAR window["__single-search-result__PROPS"]=
+WINVAR window["__bic-seo__PROPS"]=
+WINVAR window["__search-seo-info-text__PROPS"]=
+WINVAR window["__internal-linking-seo__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation_footer__PROPS"]=
+WINVAR window.isUserHasAuthCookie =
+WINVAR window.OneTrust.geolocationResponse =
+WINVAR window.__otCookieUtils =
+WINVAR window.OptanonWrapper =
+WINVAR window.OneTrust =
+WINVAR window.__otHandleNavigateClick =
+CTX0 emektedir. Akıllı kol saatleri, çeşitli markalara ait çeşitli özellik ve pil ömrüne sahiptir. Bu saatleri satın alan bireylere genellikle aldıkları saat ile birlikte saate ait şarj aleti de verilmektedir. Kimi zaman ise bu şarjları vermeye gerek duyulmaz. Akıllı kol saatlerini Trendyol’da bulabilirsiniz."       }     }   ] } </script><script type="application/ld+json"> {  "@context": "https://schema.org",  "@type": "ItemList",  "url": "https://www.trendyol.com/akilli-saat-x-c1240",  "name": "Akıllı Saat Trendyol'da! 🧡",  "description": "Trendyol'da Akıllı Saat keşfet! 🛍️ Tek tıkla hemen al, kolay iade ve güvenli ödeme 💫",  "numberOfItems": "6431",  "itemListElement": [   {    "@type": "ListItem",    "position": 1,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/xiaomi/redmi-watch-6-active-gece-yarisi-siyahi-1-85-amoled-18-gunluk-pil-omru-xiaomi-turkiye-garantili-p-1183846853",     "name": "Xiaomi REDMI Watch 6 Active Gece Yarısı Siyahı 1.85\\\" AMOLED 18 günlük pil ömrü (Xiaomi Türkiye Garantili)",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty1891/prod/QC_PREP/20260811/16/836c1787-aa2e-321d-8c6b-0010e1f8b9b4/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000439/product/media/images/prod/PIM/20260825/09/98254c90-c159-4562-a374-d607fa47fad3/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000439/product/media/images/prod/PIM/20260825/09/65cbf513-41f8-4dc8-9f2f-3857822456ff/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000439/product/media/images/prod/PIM/20260825/09/1a99532f-c085-4175-aa94-f0632c166c74/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000439/product/media/images/prod/PIM/20260825/09/8ad0132e-2d2d-4c24-b1e4-73add96837d8/1_org_zoom.jpg",      "https://cdn.dsmcdn.com
+CTX1 /ty1000439/product/media/images/prod/PIM/20260825/09/4011d016-42a9-48b0-b911-4372d29f468d/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000439/product/media/images/prod/PIM/20260825/09/4b69170b-e9d6-4b94-ad39-a41dffe472ce/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000440/product/media/images/prod/PIM/20260825/09/ee085409-f8c0-4da1-befe-bd7796e1cd9e/1_org_zoom.jpg"     ],     "description": "Xiaomi REDMI Watch 6 Active Gece Yarısı Siyahı 1.85\\\" AMOLED 18 günlük pil ömrü (Xiaomi Türkiye Garantili) yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "1183846853",     "color": "",     "brand": {      "@type": "Brand",      "name": "Xiaomi"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/xiaomi/redmi-watch-6-active-gece-yarisi-siyahi-1-85-amoled-18-gunluk-pil-omru-xiaomi-turkiye-garantili-p-1183846853",      "priceCurrency": "TRY",      "price": "2056.15",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       
+CTX2 9",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       },       "deliveryTime": {        "@type": "ShippingDeliveryTime",        "businessDays": {         "@type": "OpeningHoursSpecification",         "dayOfWeek": [          "https://schema.org/Monday",          "https://schema.org/Tuesday",          "https://schema.org/Wednesday",          "https://schema.org/Thursday",          "https://schema.org/Friday",          "https://schema.org/Saturday",          "https://schema.org/Sunday"         ]        }       }      },      "availability": "https://schema.org/InStock"     }    }   },   {    "@type": "ListItem",    "position": 2,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/technomen/arama-ozellikli-ve-tum-telefonlarla-uyumlu-turkce-yeni-versiyon-akilli-saat-ve-bluetooth-kulaklik-p-862773860",     "name": "TECHNOMEN Arama Özellikli ve Tüm Telefonlarla Uyumlu Türkçe Yeni Versiyon Akıllı Saat ve Bluetooth Kulaklık",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty1576/prod/QC/20241001/14/bac0211d-3ccf-384e-982a-b7a9f916795f/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1575/prod/QC/20241001/14/0a2c0ef6-3f4c-316d-b82c-9d3d69aad8b5/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1575/prod/QC/20241001/14/c62568e8-56f3-3592-b628-49102ee3f8b0/1_org_zoom.jpg"     ],     "description": "TECHNOMEN Arama Özellikli ve Tüm Telefonlarla Uyumlu Türkçe Yeni Versiyon Akıllı Saat ve Bluetooth Kulaklık yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "862773860",     "color": "",     "brand": {      "@type": "Brand",      "name": "TECHNOMEN"     },     "offers": {      "@type": "Offer",      "url": "https://www.trend
+CTX3 Kulaklık",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty1576/prod/QC/20241001/14/bac0211d-3ccf-384e-982a-b7a9f916795f/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1575/prod/QC/20241001/14/0a2c0ef6-3f4c-316d-b82c-9d3d69aad8b5/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1575/prod/QC/20241001/14/c62568e8-56f3-3592-b628-49102ee3f8b0/1_org_zoom.jpg"     ],     "description": "TECHNOMEN Arama Özellikli ve Tüm Telefonlarla Uyumlu Türkçe Yeni Versiyon Akıllı Saat ve Bluetooth Kulaklık yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "862773860",     "color": "",     "brand": {      "@type": "Brand",      "name": "TECHNOMEN"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/technomen/arama-ozellikli-ve-tum-telefonlarla-uyumlu-turkce-yeni-versiyon-akilli-saat-ve-bluetooth-kulaklik-p-862773860",      "priceCurrency": "TRY",      "price": "899.93",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       }

@@ -1,0 +1,75 @@
+PATH /buzdolabi-x-c103623 LEN 1703044
+HEAD <!DOCTYPE html><html lang="tr-TR" dir="ltr" style="--text-primary:#f27a1a;--background-primary:#f27a1a;--icon-primary:#f27a1a;--action-primary:#f27a1a;--price-primary:#f27a1a;"><head><meta charset="utf-8"/><meta name="deployment" content="web-shell-core-54bc79b778-b5ldr"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="application-name" content="Trendyol"/><meta name="apple-mobile-web-app-title" content="Trendyol"/><meta name="msapplication-starturl" content="/"/><meta name="format-detection" content="telephone=no"/><meta name="theme-color" content="#F9F9F9"/><meta http-equiv="X-UA-Compatible" content="IE=Edge"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta property="og:type" content="website"/><base href="/"/><link rel="icon" href="/s/favicon.ico"/><meta property="al:ios:app_store_id" content="524362642"/><meta property="al:ios:app_name" content="Trendyol"/><meta property="al:android:package" content="trendyol.com"/><meta property="al:android:app_name" content="Trendyol.com"/><meta name="p:domain_verify" content="548cd34a2fc8e4ee8db87e3c477e2661"/><meta name="yandex-verification" content="3b0097905d68c5a3"/><meta property="og:site_name" content="Trendyol.com"/><meta property="fb:app_id" content="137649336305073"/><meta property="fb:page_id" content="234419707855"/><meta name="twitter:domain" content="trendyol.com"/><meta name="twitter:card" content="product"/><meta name="twit
+SCRIPT <script>
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" crossorigin="anonymous">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.dsmcdn.com/ring/ring-manager.js">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" data-domain-script="9f39d2ab-554a-4143-a486-c570be9822ac" data-document-language="true" def
+SCRIPT <script>
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/configs/www.trendyol.com.js">
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/public/js/eyeAble.js">
+SCRIPT <script puzzle-dependency="ty-library" src="https://cdn.dsmcdn.com/sfweb/static/library.7c850f77c9e7ae1ca588cf35b0416e6e.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="ty-libraryv2" src="https://cdn.dsmcdn.com/sfweb/static/libraryv2.9ed3c4aeb24b418a495eb7901f5950b5.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="sf-common-legacy" src="https://cdn.dsmcdn.com/sfweb/static/sf-common-legacy.20260106.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="react-19-2-6" src="https://cdn.dsmcdn.com/sfweb/static/react-19.2.6.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib" src="https://cdn.dsmcdn.com/sfweb/master/puzzle.min.3bd71db7e8d5c3a3.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib-config" type="text/javascript">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+WINVAR window["__single-search-result_preload-images__PROPS"]=
+WINVAR window._gcol =
+WINVAR window.getMergenInstance =
+WINVAR window.__initMergen=
+WINVAR window.getMergenInstance =
+WINVAR window["__PUZZLE_CONFIG_new-user-banner__"]=
+WINVAR window["__new-user-banner__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_single-search-result__"]=
+WINVAR window["__single-search-result__PROPS"]=
+WINVAR window["__bic-seo__PROPS"]=
+WINVAR window["__search-seo-info-text__PROPS"]=
+WINVAR window["__internal-linking-seo__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation_footer__PROPS"]=
+WINVAR window.isUserHasAuthCookie =
+WINVAR window.OneTrust.geolocationResponse =
+WINVAR window.__otCookieUtils =
+WINVAR window.OptanonWrapper =
+WINVAR window.OneTrust =
+WINVAR window.__otHandleNavigateClick =
+CTX0 ız gerekir. Seçeceğiniz ürünün yeterli depolama alanına ve erişilebilir bir iç düzene sahip olması önemlidir. Buzdolabının çalışma sesinden rahatsızlık duyuyorsanız alacağınız buzdolabının ses seviyesini kontrol edebilirsiniz. Daha uzun ömürlü bir cihaza sahip olmak isterseniz bu faktörlere dikkat ederek isteklerinize ve bütçenize uygun modeli bulabilirsiniz."       }     }   ] } </script><script type="application/ld+json"> {  "@context": "https://schema.org",  "@type": "ItemList",  "url": "https://www.trendyol.com/buzdolabi-x-c103623",  "name": "Buzdolabı Trendyol'da! 🧡",  "description": "Trendyol'da Buzdolabı keşfet! 🛍️ Tek tıkla hemen al, kolay iade ve güvenli ödeme 💫",  "numberOfItems": "1214",  "itemListElement": [   {    "@type": "ListItem",    "position": 1,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/altus/alk471xe490l-dijital-ekranli-kombi-buzdolabi-p-839811652",     "name": "Altus ALK471XE490L Dijital Ekranlı Kombi Buzdolabı",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty1634/prod/QC/20250206/13/174cd6e6-6bb8-3119-b102-592a79845f62/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1634/prod/QC/20250206/13/9ab4605f-ffa3-3ad9-b259-31beeafe9fc3/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1632/prod/QC/20250206/13/867d4f2b-7923-3c01-961b-d4257b7c0fb3/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1633/prod/QC/20250206/13/97891be8-a75c-3e45-bfda-4388dba85b67/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1632/prod/QC/20250206/13/f0293472-0ac0-33b6-a128-b6b6da25889a/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1634/prod/QC/20250206/13/8a285f59-38c8-3e37-a982-75c3b71b6222/1_org_zoom.jpg"     ],     "description": "Altus ALK471XE490L Dijital Ekranlı Kombi
+CTX1 3/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1632/prod/QC/20250206/13/867d4f2b-7923-3c01-961b-d4257b7c0fb3/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1633/prod/QC/20250206/13/97891be8-a75c-3e45-bfda-4388dba85b67/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1632/prod/QC/20250206/13/f0293472-0ac0-33b6-a128-b6b6da25889a/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1634/prod/QC/20250206/13/8a285f59-38c8-3e37-a982-75c3b71b6222/1_org_zoom.jpg"     ],     "description": "Altus ALK471XE490L Dijital Ekranlı Kombi Buzdolabı yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "839811652",     "color": "",     "brand": {      "@type": "Brand",      "name": "Altus"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/altus/alk471xe490l-dijital-ekranli-kombi-buzdolabi-p-839811652",      "priceCurrency": "TRY",      "price": "37330.00",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"      
+CTX2    "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       },       "deliveryTime": {        "@type": "ShippingDeliveryTime",        "businessDays": {         "@type": "OpeningHoursSpecification",         "dayOfWeek": [          "https://schema.org/Monday",          "https://schema.org/Tuesday",          "https://schema.org/Wednesday",          "https://schema.org/Thursday",          "https://schema.org/Friday",          "https://schema.org/Saturday",          "https://schema.org/Sunday"         ]        }       }      },      "availability": "https://schema.org/InStock"     }    }   },   {    "@type": "ListItem",    "position": 2,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/dijitsu/dbd200-statik-buzdolabi-p-72800976",     "name": "Dijitsu DBD200 Statik Buzdolabı",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000545/product/media/images/prod/PIM/20261223/11/c2d77776-b099-4d30-9f96-ce3bc592480d/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000544/product/media/images/prod/PIM/20261223/11/111f8b7a-7338-4030-a526-2824c4b8184f/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000545/product/media/images/prod/PIM/20261223/11/40302748-7cbf-44e0-b89f-5dda58b88217/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000545/product/media/images/prod/PIM/20261223/11/c6976510-03d1-4513-b3db-1e26ef5eb7e6/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000545/product/media/images/prod/PIM/20261223/11/c07aacb0-bc45-44bc-a79f-228bff072e09/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000545/product/media/images/prod/PIM/2
+CTX3 nresize/400/-/ty1000545/product/media/images/prod/PIM/20261223/11/c07aacb0-bc45-44bc-a79f-228bff072e09/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000545/product/media/images/prod/PIM/20261223/11/6f7a4b3e-0770-4479-9d8f-dbf4ac2a9775/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000545/product/media/images/prod/PIM/20261223/11/99760167-adfa-4208-990f-42b243510217/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2006/prod/QC_ENRICHMENT/20261103/10/e734095b-dff0-393c-ac1a-472ef3cdd4e8/1_org_zoom.jpg"     ],     "description": "Dijitsu DBD200 Statik Buzdolabı yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "72800976",     "color": "",     "brand": {      "@type": "Brand",      "name": "Dijitsu"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/dijitsu/dbd200-statik-buzdolabi-p-72800976",      "priceCurrency": "TRY",      "price": "15799.00",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"      

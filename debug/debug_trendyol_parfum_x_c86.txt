@@ -1,0 +1,75 @@
+PATH /parfum-x-c86 LEN 2348309
+HEAD <!DOCTYPE html><html lang="tr-TR" dir="ltr" style="--text-primary:#f27a1a;--background-primary:#f27a1a;--icon-primary:#f27a1a;--action-primary:#f27a1a;--price-primary:#f27a1a;"><head><meta charset="utf-8"/><meta name="deployment" content="web-shell-core-54bc79b778-vt2ct"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="application-name" content="Trendyol"/><meta name="apple-mobile-web-app-title" content="Trendyol"/><meta name="msapplication-starturl" content="/"/><meta name="format-detection" content="telephone=no"/><meta name="theme-color" content="#F9F9F9"/><meta http-equiv="X-UA-Compatible" content="IE=Edge"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta property="og:type" content="website"/><base href="/"/><link rel="icon" href="/s/favicon.ico"/><meta property="al:ios:app_store_id" content="524362642"/><meta property="al:ios:app_name" content="Trendyol"/><meta property="al:android:package" content="trendyol.com"/><meta property="al:android:app_name" content="Trendyol.com"/><meta name="p:domain_verify" content="548cd34a2fc8e4ee8db87e3c477e2661"/><meta name="yandex-verification" content="3b0097905d68c5a3"/><meta property="og:site_name" content="Trendyol.com"/><meta property="fb:app_id" content="137649336305073"/><meta property="fb:page_id" content="234419707855"/><meta name="twitter:domain" content="trendyol.com"/><meta name="twitter:card" content="product"/><meta name="twit
+SCRIPT <script>
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" crossorigin="anonymous">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.dsmcdn.com/ring/ring-manager.js">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" data-domain-script="9f39d2ab-554a-4143-a486-c570be9822ac" data-document-language="true" def
+SCRIPT <script>
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/configs/www.trendyol.com.js">
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/public/js/eyeAble.js">
+SCRIPT <script puzzle-dependency="ty-library" src="https://cdn.dsmcdn.com/sfweb/static/library.7c850f77c9e7ae1ca588cf35b0416e6e.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="ty-libraryv2" src="https://cdn.dsmcdn.com/sfweb/static/libraryv2.9ed3c4aeb24b418a495eb7901f5950b5.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="sf-common-legacy" src="https://cdn.dsmcdn.com/sfweb/static/sf-common-legacy.20260106.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="react-19-2-6" src="https://cdn.dsmcdn.com/sfweb/static/react-19.2.6.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib" src="https://cdn.dsmcdn.com/sfweb/master/puzzle.min.3bd71db7e8d5c3a3.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib-config" type="text/javascript">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+WINVAR window["__single-search-result_preload-images__PROPS"]=
+WINVAR window._gcol =
+WINVAR window.getMergenInstance =
+WINVAR window.__initMergen=
+WINVAR window.getMergenInstance =
+WINVAR window["__PUZZLE_CONFIG_new-user-banner__"]=
+WINVAR window["__new-user-banner__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_single-search-result__"]=
+WINVAR window["__single-search-result__PROPS"]=
+WINVAR window["__bic-seo__PROPS"]=
+WINVAR window["__search-seo-info-text__PROPS"]=
+WINVAR window["__internal-linking-seo__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation_footer__PROPS"]=
+WINVAR window.isUserHasAuthCookie =
+WINVAR window.OneTrust.geolocationResponse =
+WINVAR window.__otCookieUtils =
+WINVAR window.OptanonWrapper =
+WINVAR window.OneTrust =
+WINVAR window.__otHandleNavigateClick =
+CTX0 s hâlinde olan parfüm daha kolay bozulmaya başlar. Bu sebeple koku sıkmadığınız zamanlarda parfümün ağzını kapalı tutmaya özen göstermelisiniz. Kullandığınız parfümlerin 15 ila 20 derece arasında saklanmasına dikkat edebilirsiniz. Bu sebeple özellikle seyahate çıkarken parfümü yanınızda götürmek yerine küçük bir şişeye kullanacağınız kadar ürün koyup yanınıza alabilirsiniz."       }     }   ] } </script><script type="application/ld+json"> {  "@context": "https://schema.org",  "@type": "ItemList",  "url": "https://www.trendyol.com/parfum-x-c86",  "name": "Parfüm Trendyol'da! 🧡",  "description": "Trendyol'da Parfüm keşfet! 🛍️ Tek tıkla hemen al, kolay iade ve güvenli ödeme 💫",  "numberOfItems": "51842",  "itemListElement": [   {    "@type": "ListItem",    "position": 1,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/lumenascent/liora-kadin-parfum-floral-edp-50-ml-p-971347342",     "name": "LumenaScent Liora Kadın Parfüm Floral Edp 50 ml",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000547/product/media/images/prod/PIM/20261225/13/dc78a59a-25fb-428a-a6ec-7c10a2c22708/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000547/product/media/images/prod/PIM/20261225/13/5336fdd1-9dff-4d7f-bc5d-4930ea3a3c7d/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000547/product/media/images/prod/PIM/20261225/13/3ce2cc1f-dc31-4b8f-92a6-1dc7c745c1a5/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000548/product/media/images/prod/PIM/20261225/13/cf0c80c2-682f-4ea4-aa10-cec512e12817/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000547/product/media/images/prod/PIM/20261225/13/8402abcc-7048-4dff-9824-fedf5a530fd9/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2072/prod/QC_ENRICHMENT
+CTX1 /images/prod/PIM/20261225/13/3ce2cc1f-dc31-4b8f-92a6-1dc7c745c1a5/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000548/product/media/images/prod/PIM/20261225/13/cf0c80c2-682f-4ea4-aa10-cec512e12817/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000547/product/media/images/prod/PIM/20261225/13/8402abcc-7048-4dff-9824-fedf5a530fd9/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2072/prod/QC_ENRICHMENT/20261221/16/3e9159d2-4c2c-3e7e-ba47-223c5f206d8a/1_org_zoom.jpg"     ],     "description": "LumenaScent Liora Kadın Parfüm Floral Edp 50 ml yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "971347342",     "color": "",     "brand": {      "@type": "Brand",      "name": "LumenaScent"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/lumenascent/liora-kadin-parfum-floral-edp-50-ml-p-971347342",      "priceCurrency": "TRY",      "price": "309.90",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       }
+CTX2 ue": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       },       "deliveryTime": {        "@type": "ShippingDeliveryTime",        "businessDays": {         "@type": "OpeningHoursSpecification",         "dayOfWeek": [          "https://schema.org/Monday",          "https://schema.org/Tuesday",          "https://schema.org/Wednesday",          "https://schema.org/Thursday",          "https://schema.org/Friday",          "https://schema.org/Saturday",          "https://schema.org/Sunday"         ]        }       }      },      "availability": "https://schema.org/InStock"     }    }   },   {    "@type": "ListItem",    "position": 2,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/imprime/muse-edp-kadin-parfum-50ml-ciceksi-meyveli-frenk-uzumu-lavanta-yasemin-vanilya-misk-amber-p-279708971",     "name": "Imprime Muse Edp Kadın Parfüm 50ml | Çiçeksi, Meyveli | Frenk Üzümü, Lavanta, Yasemin, Vanilya, Misk, Amber",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty2063/prod/QC_ENRICHMENT/20261214/08/d6fe09a6-0d3b-30b7-982c-d790ddc5d980/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2050/prod/QC_ENRICHMENT/20261207/14/0be864d1-b077-3ef5-bfbe-1b093c8694d2/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2051/prod/QC_ENRICHMENT/20261207/14/fe577b94-2638-3a89-82da-2a1bc0342dab/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2051/prod/QC_ENRICHMENT/20261207/14/cee37833-4a10-35db-9f32-05e9bc00a52f/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2050/prod/QC_ENRICHMENT/20261207/14/1d63158d-0d30-380e-8692-de12d82c6cbd/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2052/prod/QC_ENRICHMENT/20261207/
+CTX3 pg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2052/prod/QC_ENRICHMENT/20261207/14/a716f8f9-07e5-3d56-abb0-e0066243f549/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2051/prod/QC_ENRICHMENT/20261207/14/1919b8e7-f880-3a42-86b1-c302c8df9fb5/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2051/prod/QC_ENRICHMENT/20261207/14/cc8fbdd8-1ca4-3802-90f7-7bcc3c7f8d0e/1_org_zoom.jpg"     ],     "description": "Imprime Muse Edp Kadın Parfüm 50ml | Çiçeksi, Meyveli | Frenk Üzümü, Lavanta, Yasemin, Vanilya, Misk, Amber yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "279708971",     "color": "",     "brand": {      "@type": "Brand",      "name": "Imprime"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/imprime/muse-edp-kadin-parfum-50ml-ciceksi-meyveli-frenk-uzumu-lavanta-yasemin-vanilya-misk-amber-p-279708971",      "priceCurrency": "TRY",      "price": "619.00",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       }

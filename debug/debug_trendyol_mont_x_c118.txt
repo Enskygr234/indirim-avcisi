@@ -1,0 +1,75 @@
+PATH /mont-x-c118 LEN 2688166
+HEAD <!DOCTYPE html><html lang="tr-TR" dir="ltr" style="--text-primary:#f27a1a;--background-primary:#f27a1a;--icon-primary:#f27a1a;--action-primary:#f27a1a;--price-primary:#f27a1a;"><head><meta charset="utf-8"/><meta name="deployment" content="web-shell-core-54bc79b778-gqkpv"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="application-name" content="Trendyol"/><meta name="apple-mobile-web-app-title" content="Trendyol"/><meta name="msapplication-starturl" content="/"/><meta name="format-detection" content="telephone=no"/><meta name="theme-color" content="#F9F9F9"/><meta http-equiv="X-UA-Compatible" content="IE=Edge"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta property="og:type" content="website"/><base href="/"/><link rel="icon" href="/s/favicon.ico"/><meta property="al:ios:app_store_id" content="524362642"/><meta property="al:ios:app_name" content="Trendyol"/><meta property="al:android:package" content="trendyol.com"/><meta property="al:android:app_name" content="Trendyol.com"/><meta name="p:domain_verify" content="548cd34a2fc8e4ee8db87e3c477e2661"/><meta name="yandex-verification" content="3b0097905d68c5a3"/><meta property="og:site_name" content="Trendyol.com"/><meta property="fb:app_id" content="137649336305073"/><meta property="fb:page_id" content="234419707855"/><meta name="twitter:domain" content="trendyol.com"/><meta name="twitter:card" content="product"/><meta name="twit
+SCRIPT <script>
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" crossorigin="anonymous">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.dsmcdn.com/ring/ring-manager.js">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" data-domain-script="9f39d2ab-554a-4143-a486-c570be9822ac" data-document-language="true" def
+SCRIPT <script>
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/configs/www.trendyol.com.js">
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/public/js/eyeAble.js">
+SCRIPT <script puzzle-dependency="ty-library" src="https://cdn.dsmcdn.com/sfweb/static/library.7c850f77c9e7ae1ca588cf35b0416e6e.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="ty-libraryv2" src="https://cdn.dsmcdn.com/sfweb/static/libraryv2.9ed3c4aeb24b418a495eb7901f5950b5.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="sf-common-legacy" src="https://cdn.dsmcdn.com/sfweb/static/sf-common-legacy.20260106.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="react-19-2-6" src="https://cdn.dsmcdn.com/sfweb/static/react-19.2.6.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib" src="https://cdn.dsmcdn.com/sfweb/master/puzzle.min.3bd71db7e8d5c3a3.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib-config" type="text/javascript">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+WINVAR window["__single-search-result_preload-images__PROPS"]=
+WINVAR window._gcol =
+WINVAR window.getMergenInstance =
+WINVAR window.__initMergen=
+WINVAR window.getMergenInstance =
+WINVAR window["__PUZZLE_CONFIG_new-user-banner__"]=
+WINVAR window["__new-user-banner__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_single-search-result__"]=
+WINVAR window["__single-search-result__PROPS"]=
+WINVAR window["__bic-seo__PROPS"]=
+WINVAR window["__search-seo-info-text__PROPS"]=
+WINVAR window["__internal-linking-seo__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation_footer__PROPS"]=
+WINVAR window.isUserHasAuthCookie =
+WINVAR window.OneTrust.geolocationResponse =
+WINVAR window.__otCookieUtils =
+WINVAR window.OptanonWrapper =
+WINVAR window.OneTrust =
+WINVAR window.__otHandleNavigateClick =
+CTX0 ada hem de şık bir görünüm sağlamada çok yardımcı olabilir. Aksesuar ya da giysi kombinleri yaparken kontrast renkleri harmanlayabilirsiniz. Soğuk havalarda katmanlı giyim yaparak hem sıcak kalabilir hem de şık görünebilirsiniz. Örneğin, bir gömlek veya kazak altına ince bir tişört giyebilir ve üzerine montunuzu ekleyebilirsiniz."       }     }   ] } </script><script type="application/ld+json"> {  "@context": "https://schema.org",  "@type": "ItemList",  "url": "https://www.trendyol.com/mont-x-c118",  "name": "Mont Trendyol'da! 🧡",  "description": "Trendyol'da Mont keşfet! 🛍️ Tek tıkla hemen al, kolay iade ve güvenli ödeme 💫",  "numberOfItems": "63001",  "itemListElement": [   {    "@type": "ListItem",    "position": 1,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/manmark/kadin-kurk-yakali-kislik-sisme-mont-su-gecirmez-ici-dolum-oversize-puffy-mont-gece-siyahi-p-1274968152",     "name": "MANMARK Kadın Kürk Yakalı Kışlık Şişme Mont Su Geçirmez İçi Dolum Oversize Puffy Mont Gece Siyahı",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty2071/prod/QC_ENRICHMENT/20261222/20/a159b707-2322-301c-912f-534465c23bfe/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2071/prod/QC_ENRICHMENT/20261222/20/7a7fb6ca-21af-383d-a53e-7c9e5aae56b2/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2071/prod/QC_ENRICHMENT/20261222/20/e61c536d-6a3d-3f81-9684-ee4cec0e8129/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2071/prod/QC_ENRICHMENT/20261222/20/ed44d22c-be44-354a-8030-e7f23faf09b4/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2071/prod/QC_ENRICHMENT/20261222/20/389342ea-5ba2-38f5-8423-39d9de4bd90c/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2073/prod/QC_ENRICHMENT/20261222/20/2f401ec
+CTX1 rg_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2071/prod/QC_ENRICHMENT/20261222/20/ed44d22c-be44-354a-8030-e7f23faf09b4/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2071/prod/QC_ENRICHMENT/20261222/20/389342ea-5ba2-38f5-8423-39d9de4bd90c/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2073/prod/QC_ENRICHMENT/20261222/20/2f401ec1-1975-34ae-a6cc-28cf665c509d/1_org_zoom.jpg"     ],     "description": "MANMARK Kadın Kürk Yakalı Kışlık Şişme Mont Su Geçirmez İçi Dolum Oversize Puffy Mont Gece Siyahı yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "1274968152",     "color": "",     "brand": {      "@type": "Brand",      "name": "MANMARK"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/manmark/kadin-kurk-yakali-kislik-sisme-mont-su-gecirmez-ici-dolum-oversize-puffy-mont-gece-siyahi-p-1274968152",      "priceCurrency": "TRY",      "price": "1799.00",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       
+CTX2 pingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       },       "deliveryTime": {        "@type": "ShippingDeliveryTime",        "businessDays": {         "@type": "OpeningHoursSpecification",         "dayOfWeek": [          "https://schema.org/Monday",          "https://schema.org/Tuesday",          "https://schema.org/Wednesday",          "https://schema.org/Thursday",          "https://schema.org/Friday",          "https://schema.org/Saturday",          "https://schema.org/Sunday"         ]        }       }      },      "availability": "https://schema.org/InStock"     }    }   },   {    "@type": "ListItem",    "position": 2,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/jakko/kadin-kapusonlu-kislik-sisme-mont-p-1211795469",     "name": "Jakko Kadın Kapüşonlu Kışlık Şişme Mont",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty2012/prod/QC_PREP/20261107/21/86df4a6f-df9c-3432-950b-5c179b0ed487/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2027/prod/QC_ENRICHMENT/20261119/16/78ece339-9280-38c0-9df4-2a3bb1fe907f/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2013/prod/QC_PREP/20261107/21/5d590547-e088-3f23-ae92-ff3b28b269ab/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2011/prod/QC_PREP/20261107/21/f056ac7f-1f66-3b50-8696-c981d74b9a18/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2011/prod/QC_PREP/20261107/21/db12354f-5718-3c5e-a060-145f1185ed8a/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2012/prod/QC_PREP/20261107/21/d324efa4-63ca-3bda-a928-0ff84a4524e0/1_org_zoom.jpg"     ],     "description": "Jakko Kadın Kap
+CTX3 7f/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2013/prod/QC_PREP/20261107/21/5d590547-e088-3f23-ae92-ff3b28b269ab/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2011/prod/QC_PREP/20261107/21/f056ac7f-1f66-3b50-8696-c981d74b9a18/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2011/prod/QC_PREP/20261107/21/db12354f-5718-3c5e-a060-145f1185ed8a/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2012/prod/QC_PREP/20261107/21/d324efa4-63ca-3bda-a928-0ff84a4524e0/1_org_zoom.jpg"     ],     "description": "Jakko Kadın Kapüşonlu Kışlık Şişme Mont yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "1211795469",     "color": "",     "brand": {      "@type": "Brand",      "name": "Jakko"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/jakko/kadin-kapusonlu-kislik-sisme-mont-p-1211795469",      "priceCurrency": "TRY",      "price": "1202.53",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       

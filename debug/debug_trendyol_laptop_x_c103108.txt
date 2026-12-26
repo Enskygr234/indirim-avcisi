@@ -1,0 +1,75 @@
+PATH /laptop-x-c103108 LEN 1704801
+HEAD <!DOCTYPE html><html lang="tr-TR" dir="ltr" style="--text-primary:#f27a1a;--background-primary:#f27a1a;--icon-primary:#f27a1a;--action-primary:#f27a1a;--price-primary:#f27a1a;"><head><meta charset="utf-8"/><meta name="deployment" content="web-shell-core-54bc79b778-scqfj"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="application-name" content="Trendyol"/><meta name="apple-mobile-web-app-title" content="Trendyol"/><meta name="msapplication-starturl" content="/"/><meta name="format-detection" content="telephone=no"/><meta name="theme-color" content="#F9F9F9"/><meta http-equiv="X-UA-Compatible" content="IE=Edge"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta property="og:type" content="website"/><base href="/"/><link rel="icon" href="/s/favicon.ico"/><meta property="al:ios:app_store_id" content="524362642"/><meta property="al:ios:app_name" content="Trendyol"/><meta property="al:android:package" content="trendyol.com"/><meta property="al:android:app_name" content="Trendyol.com"/><meta name="p:domain_verify" content="548cd34a2fc8e4ee8db87e3c477e2661"/><meta name="yandex-verification" content="3b0097905d68c5a3"/><meta property="og:site_name" content="Trendyol.com"/><meta property="fb:app_id" content="137649336305073"/><meta property="fb:page_id" content="234419707855"/><meta name="twitter:domain" content="trendyol.com"/><meta name="twitter:card" content="product"/><meta name="twit
+SCRIPT <script>
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" crossorigin="anonymous">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.dsmcdn.com/ring/ring-manager.js">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" data-domain-script="9f39d2ab-554a-4143-a486-c570be9822ac" data-document-language="true" def
+SCRIPT <script>
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/configs/www.trendyol.com.js">
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/public/js/eyeAble.js">
+SCRIPT <script puzzle-dependency="ty-library" src="https://cdn.dsmcdn.com/sfweb/static/library.7c850f77c9e7ae1ca588cf35b0416e6e.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="ty-libraryv2" src="https://cdn.dsmcdn.com/sfweb/static/libraryv2.9ed3c4aeb24b418a495eb7901f5950b5.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="sf-common-legacy" src="https://cdn.dsmcdn.com/sfweb/static/sf-common-legacy.20260106.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="react-19-2-6" src="https://cdn.dsmcdn.com/sfweb/static/react-19.2.6.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib" src="https://cdn.dsmcdn.com/sfweb/master/puzzle.min.3bd71db7e8d5c3a3.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib-config" type="text/javascript">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+WINVAR window["__single-search-result_preload-images__PROPS"]=
+WINVAR window._gcol =
+WINVAR window.getMergenInstance =
+WINVAR window.__initMergen=
+WINVAR window.getMergenInstance =
+WINVAR window["__PUZZLE_CONFIG_new-user-banner__"]=
+WINVAR window["__new-user-banner__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_single-search-result__"]=
+WINVAR window["__single-search-result__PROPS"]=
+WINVAR window["__bic-seo__PROPS"]=
+WINVAR window["__search-seo-info-text__PROPS"]=
+WINVAR window["__internal-linking-seo__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation_footer__PROPS"]=
+WINVAR window.isUserHasAuthCookie =
+WINVAR window.OneTrust.geolocationResponse =
+WINVAR window.__otCookieUtils =
+WINVAR window.OptanonWrapper =
+WINVAR window.OneTrust =
+WINVAR window.__otHandleNavigateClick =
+CTX0 nlar, oyun veya iş için daha fazla alan sağlar. Pil ömrü, grafik ekranı, klavye ya da touchpad gibi birçok özellik de laptop seçiminde önemlidir. Tüm bu detaylar göz önüne alınarak istediğiniz özelliklere sahip ve amacınıza uygun olan laptop modelini Trendyol üzerinden inceleyip satın alabilirsiniz."       }     }   ] } </script><script type="application/ld+json"> {  "@context": "https://schema.org",  "@type": "ItemList",  "url": "https://www.trendyol.com/laptop-x-c103108",  "name": "Laptop Trendyol'da! 🧡",  "description": "Trendyol'da Laptop keşfet! 🛍️ Tek tıkla hemen al, kolay iade ve güvenli ödeme 💫",  "numberOfItems": "10369",  "itemListElement": [   {    "@type": "ListItem",    "position": 1,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/monster/abra-a5-v22-5-7-intel-core-7-230h-8-gb-ram-500-gb-ssd-4-gb-rtx-3050-windows-11-15-6-fhd-144-hz-oyun-bilgisayari-p-1202644267",     "name": "MONSTER Abra A5 V22.5.7 Intel Core 7 230H 8 GB RAM 500 GB SSD 4 GB RTX 3050 Windows 11 15,6\\\" FHD 144 Hz Oyun Bilgisayarı",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty2033/prod/QC_ENRICHMENT/20261126/13/fd808387-4586-32c9-a243-175208607742/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2034/prod/QC_ENRICHMENT/20261126/13/f1e5d1a6-6ecb-3766-a092-2638124e9868/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2033/prod/QC_ENRICHMENT/20261126/13/2df61420-b668-3341-9dd0-e32246362c37/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2034/prod/QC_ENRICHMENT/20261126/13/ad5293f2-dc24-39af-ab40-6a5e23631d24/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2033/prod/QC_ENRICHMENT/20261126/13/6b37dee3-a48a-3924-9e6e-938fd89ff360/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2033/prod/QC_ENRI
+CTX1 ize/400/-/ty2033/prod/QC_ENRICHMENT/20261126/13/a189ec6f-28d4-3057-a2f1-f9de03a5ef01/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2033/prod/QC_ENRICHMENT/20261126/13/8d97ed3d-7dc3-30c3-8d4d-7857046715ef/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2032/prod/QC_ENRICHMENT/20261126/13/9f7d7cb0-b940-31e1-bdff-5522f67b21e7/1_org_zoom.jpg"     ],     "description": "MONSTER Abra A5 V22.5.7 Intel Core 7 230H 8 GB RAM 500 GB SSD 4 GB RTX 3050 Windows 11 15,6\\\" FHD 144 Hz Oyun Bilgisayarı yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "1202644267",     "color": "",     "brand": {      "@type": "Brand",      "name": "MONSTER"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/monster/abra-a5-v22-5-7-intel-core-7-230h-8-gb-ram-500-gb-ssd-4-gb-rtx-3050-windows-11-15-6-fhd-144-hz-oyun-bilgisayari-p-1202644267",      "priceCurrency": "TRY",      "price": "39999.00",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"      
+CTX2 aryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       },       "deliveryTime": {        "@type": "ShippingDeliveryTime",        "businessDays": {         "@type": "OpeningHoursSpecification",         "dayOfWeek": [          "https://schema.org/Monday",          "https://schema.org/Tuesday",          "https://schema.org/Wednesday",          "https://schema.org/Thursday",          "https://schema.org/Friday",          "https://schema.org/Saturday",          "https://schema.org/Sunday"         ]        }       }      },      "availability": "https://schema.org/InStock"     }    }   },   {    "@type": "ListItem",    "position": 2,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/lenovo/ideapad-slim-3-ryzen-5-40-8gb-512gb-ssd-15-6-fhd-freedos-82xq01d2tx-p-1159656635",     "name": "LENOVO Ideapad Slim 3 Ryzen 5 40 8GB 512GB SSD 15.6\\\" FHD FreeDOS 82XQ01D2TX",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000413/product/media/images/prod/PIM/20260707/10/d3b4ea3e-9815-4d41-9c6b-f3e16557a975/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000414/product/media/images/prod/PIM/20260707/10/e4dfc117-9158-4ff2-bc48-fde53b629509/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000413/product/media/images/prod/PIM/20260707/10/dc638e82-0700-4f4b-b5c5-e7ec9a1f5c94/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000413/product/media/images/prod/PIM/20260707/10/944d0918-5fe0-4c08-a142-70b3c2499aea/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000412/product/media/images/prod/PIM/20260707/10/626c791f-68a8-4766-ac91-a681d9df12c3/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/
+CTX3 org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000413/product/media/images/prod/PIM/20260707/10/eef56dfd-d8f3-4c5b-88da-6aa6c6b994ea/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000414/product/media/images/prod/PIM/20260707/10/9dd1f4fd-4fb6-484f-b3cd-7b267d3fea04/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000414/product/media/images/prod/PIM/20260707/10/35d0aa67-00e9-4c79-a9a1-4c112ec34436/1_org_zoom.jpg"     ],     "description": "LENOVO Ideapad Slim 3 Ryzen 5 40 8GB 512GB SSD 15.6\\\" FHD FreeDOS 82XQ01D2TX yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "1159656635",     "color": "",     "brand": {      "@type": "Brand",      "name": "LENOVO"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/lenovo/ideapad-slim-3-ryzen-5-40-8gb-512gb-ssd-15-6-fhd-freedos-82xq01d2tx-p-1159656635",      "priceCurrency": "TRY",      "price": "24999.00",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"      
