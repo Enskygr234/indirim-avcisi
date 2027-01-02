@@ -1,0 +1,75 @@
+PATH /parfum-x-c86 LEN 2270577
+HEAD <!DOCTYPE html><html lang="tr-TR" dir="ltr" style="--text-primary:#f27a1a;--background-primary:#f27a1a;--icon-primary:#f27a1a;--action-primary:#f27a1a;--price-primary:#f27a1a;"><head><meta charset="utf-8"/><meta name="deployment" content="web-shell-core-75544fc49c-qskwh"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="application-name" content="Trendyol"/><meta name="apple-mobile-web-app-title" content="Trendyol"/><meta name="msapplication-starturl" content="/"/><meta name="format-detection" content="telephone=no"/><meta name="theme-color" content="#F9F9F9"/><meta http-equiv="X-UA-Compatible" content="IE=Edge"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta property="og:type" content="website"/><base href="/"/><link rel="icon" href="/s/favicon.ico"/><meta property="al:ios:app_store_id" content="524362642"/><meta property="al:ios:app_name" content="Trendyol"/><meta property="al:android:package" content="trendyol.com"/><meta property="al:android:app_name" content="Trendyol.com"/><meta name="p:domain_verify" content="548cd34a2fc8e4ee8db87e3c477e2661"/><meta name="yandex-verification" content="3b0097905d68c5a3"/><meta property="og:site_name" content="Trendyol.com"/><meta property="fb:app_id" content="137649336305073"/><meta property="fb:page_id" content="234419707855"/><meta name="twitter:domain" content="trendyol.com"/><meta name="twitter:card" content="product"/><meta name="twit
+SCRIPT <script>
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" crossorigin="anonymous">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.dsmcdn.com/ring/ring-manager.js">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" data-domain-script="9f39d2ab-554a-4143-a486-c570be9822ac" data-document-language="true" def
+SCRIPT <script>
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/configs/www.trendyol.com.js">
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/public/js/eyeAble.js">
+SCRIPT <script puzzle-dependency="ty-library" src="https://cdn.dsmcdn.com/sfweb/static/library.7c850f77c9e7ae1ca588cf35b0416e6e.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="ty-libraryv2" src="https://cdn.dsmcdn.com/sfweb/static/libraryv2.9ed3c4aeb24b418a495eb7901f5950b5.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="sf-common-legacy" src="https://cdn.dsmcdn.com/sfweb/static/sf-common-legacy.20260106.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="react-19-2-6" src="https://cdn.dsmcdn.com/sfweb/static/react-19.2.6.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib" src="https://cdn.dsmcdn.com/sfweb/master/puzzle.min.3bd71db7e8d5c3a3.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib-config" type="text/javascript">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+WINVAR window["__single-search-result_preload-images__PROPS"]=
+WINVAR window._gcol =
+WINVAR window.getMergenInstance =
+WINVAR window.__initMergen=
+WINVAR window.getMergenInstance =
+WINVAR window["__PUZZLE_CONFIG_new-user-banner__"]=
+WINVAR window["__new-user-banner__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_single-search-result__"]=
+WINVAR window["__single-search-result__PROPS"]=
+WINVAR window["__bic-seo__PROPS"]=
+WINVAR window["__search-seo-info-text__PROPS"]=
+WINVAR window["__internal-linking-seo__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation_footer__PROPS"]=
+WINVAR window.isUserHasAuthCookie =
+WINVAR window.OneTrust.geolocationResponse =
+WINVAR window.__otCookieUtils =
+WINVAR window.OptanonWrapper =
+WINVAR window.OneTrust =
+WINVAR window.__otHandleNavigateClick =
+CTX0 s hâlinde olan parfüm daha kolay bozulmaya başlar. Bu sebeple koku sıkmadığınız zamanlarda parfümün ağzını kapalı tutmaya özen göstermelisiniz. Kullandığınız parfümlerin 15 ila 20 derece arasında saklanmasına dikkat edebilirsiniz. Bu sebeple özellikle seyahate çıkarken parfümü yanınızda götürmek yerine küçük bir şişeye kullanacağınız kadar ürün koyup yanınıza alabilirsiniz."       }     }   ] } </script><script type="application/ld+json"> {  "@context": "https://schema.org",  "@type": "ItemList",  "url": "https://www.trendyol.com/parfum-x-c86",  "name": "Parfüm Trendyol'da! 🧡",  "description": "Trendyol'da Parfüm keşfet! 🛍️ Tek tıkla hemen al, kolay iade ve güvenli ödeme 💫",  "numberOfItems": "51711",  "itemListElement": [   {    "@type": "ListItem",    "position": 1,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/lumenascent/liora-kadin-parfum-floral-edp-50-ml-p-971347342",     "name": "LumenaScent Liora Kadın Parfüm Floral Edp 50 ml",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000148/product/media/images/prod/PIM/20261231/11/252db7a7-d986-4def-9c48-23d7b3662702/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000117/product/media/images/prod/PIM/20261229/09/b0f2eede-eb34-4fb0-84fb-0770ed653169/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000273/product/media/images/prod/PIM/20261229/09/2eccffe9-7ee3-49af-86da-6eae3ff47d1f/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000284/product/media/images/prod/PIM/20261229/09/5a20084d-e93c-4492-820b-23a1b6b5ebf9/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000290/product/media/images/prod/PIM/20261229/09/7cd7d827-c953-45ae-b32b-25c0cbd0f8cb/1_org_zoom.jpg"     ],     "description": "LumenaScent Liora Kadın Parfüm Floral Edp 5
+CTX1 IM/20261229/09/b0f2eede-eb34-4fb0-84fb-0770ed653169/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000273/product/media/images/prod/PIM/20261229/09/2eccffe9-7ee3-49af-86da-6eae3ff47d1f/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000284/product/media/images/prod/PIM/20261229/09/5a20084d-e93c-4492-820b-23a1b6b5ebf9/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1000290/product/media/images/prod/PIM/20261229/09/7cd7d827-c953-45ae-b32b-25c0cbd0f8cb/1_org_zoom.jpg"     ],     "description": "LumenaScent Liora Kadın Parfüm Floral Edp 50 ml yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "971347342",     "color": "",     "brand": {      "@type": "Brand",      "name": "LumenaScent"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/lumenascent/liora-kadin-parfum-floral-edp-50-ml-p-971347342",      "priceCurrency": "TRY",      "price": "329.90",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       }
+CTX2 : {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       },       "deliveryTime": {        "@type": "ShippingDeliveryTime",        "businessDays": {         "@type": "OpeningHoursSpecification",         "dayOfWeek": [          "https://schema.org/Monday",          "https://schema.org/Tuesday",          "https://schema.org/Wednesday",          "https://schema.org/Thursday",          "https://schema.org/Friday",          "https://schema.org/Saturday",          "https://schema.org/Sunday"         ]        }       }      },      "availability": "https://schema.org/InStock"     }    }   },   {    "@type": "ListItem",    "position": 2,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/mad-parfum/mad-v112-selective-50-ml-kadin-parfum-p-762581409",     "name": "Mad Parfüm Mad V112 Selective 50 ml Kadın Parfüm",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty2071/prod/QC_ENRICHMENT/20261221/14/15680057-3507-36c1-914b-34a71a1157dd/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2071/prod/QC_ENRICHMENT/20261221/14/05cc9105-6fcc-390a-a858-1bb0d9c2420c/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2073/prod/QC_ENRICHMENT/20261221/14/df42c18e-90d5-322c-8bdf-e11645201b05/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2073/prod/QC_ENRICHMENT/20261221/14/1d7aa57c-067f-3a21-ba4c-ccb3d2fd2ea9/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2073/prod/QC_ENRICHMENT/20261221/14/3b6fc9f0-d0d3-334b-b8ac-f979fa64f77a/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2072/prod/QC_ENRICHMENT/20261221/14/a0807fea-5a81-348a-b03a-07ce313475e8/1_org_zoom.jpg"    
+CTX3 om/mnresize/400/-/ty2073/prod/QC_ENRICHMENT/20261221/14/df42c18e-90d5-322c-8bdf-e11645201b05/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2073/prod/QC_ENRICHMENT/20261221/14/1d7aa57c-067f-3a21-ba4c-ccb3d2fd2ea9/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2073/prod/QC_ENRICHMENT/20261221/14/3b6fc9f0-d0d3-334b-b8ac-f979fa64f77a/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty2072/prod/QC_ENRICHMENT/20261221/14/a0807fea-5a81-348a-b03a-07ce313475e8/1_org_zoom.jpg"     ],     "description": "Mad Parfüm Mad V112 Selective 50 ml Kadın Parfüm yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "762581409",     "color": "",     "brand": {      "@type": "Brand",      "name": "Mad Parfüm"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/mad-parfum/mad-v112-selective-50-ml-kadin-parfum-p-762581409",      "priceCurrency": "TRY",      "price": "599.99",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       }

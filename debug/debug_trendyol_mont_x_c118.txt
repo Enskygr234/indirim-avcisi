@@ -1,0 +1,75 @@
+PATH /mont-x-c118 LEN 2722936
+HEAD <!DOCTYPE html><html lang="tr-TR" dir="ltr" style="--text-primary:#f27a1a;--background-primary:#f27a1a;--icon-primary:#f27a1a;--action-primary:#f27a1a;--price-primary:#f27a1a;"><head><meta charset="utf-8"/><meta name="deployment" content="web-shell-core-75544fc49c-k2hl9"/><meta name="mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="application-name" content="Trendyol"/><meta name="apple-mobile-web-app-title" content="Trendyol"/><meta name="msapplication-starturl" content="/"/><meta name="format-detection" content="telephone=no"/><meta name="theme-color" content="#F9F9F9"/><meta http-equiv="X-UA-Compatible" content="IE=Edge"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta property="og:type" content="website"/><base href="/"/><link rel="icon" href="/s/favicon.ico"/><meta property="al:ios:app_store_id" content="524362642"/><meta property="al:ios:app_name" content="Trendyol"/><meta property="al:android:package" content="trendyol.com"/><meta property="al:android:app_name" content="Trendyol.com"/><meta name="p:domain_verify" content="548cd34a2fc8e4ee8db87e3c477e2661"/><meta name="yandex-verification" content="3b0097905d68c5a3"/><meta property="og:site_name" content="Trendyol.com"/><meta property="fb:app_id" content="137649336305073"/><meta property="fb:page_id" content="234419707855"/><meta name="twitter:domain" content="trendyol.com"/><meta name="twitter:card" content="product"/><meta name="twit
+SCRIPT <script>
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script type="application/ld+json">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" crossorigin="anonymous">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.dsmcdn.com/ring/ring-manager.js">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" data-domain-script="9f39d2ab-554a-4143-a486-c570be9822ac" data-document-language="true" def
+SCRIPT <script>
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/configs/www.trendyol.com.js">
+SCRIPT <script async type="text/javascript" src="https://cdn.dsmcdn.com/sfweb/static/eye-able/public/js/eyeAble.js">
+SCRIPT <script puzzle-dependency="ty-library" src="https://cdn.dsmcdn.com/sfweb/static/library.7c850f77c9e7ae1ca588cf35b0416e6e.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="ty-libraryv2" src="https://cdn.dsmcdn.com/sfweb/static/libraryv2.9ed3c4aeb24b418a495eb7901f5950b5.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="sf-common-legacy" src="https://cdn.dsmcdn.com/sfweb/static/sf-common-legacy.20260106.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="react-19-2-6" src="https://cdn.dsmcdn.com/sfweb/static/react-19.2.6.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib" src="https://cdn.dsmcdn.com/sfweb/master/puzzle.min.3bd71db7e8d5c3a3.js" type="text/javascript">
+SCRIPT <script puzzle-dependency="puzzle-lib-config" type="text/javascript">
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script>
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+SCRIPT <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcX
+WINVAR window["__single-search-result_preload-images__PROPS"]=
+WINVAR window._gcol =
+WINVAR window.getMergenInstance =
+WINVAR window.__initMergen=
+WINVAR window.getMergenInstance =
+WINVAR window["__PUZZLE_CONFIG_new-user-banner__"]=
+WINVAR window["__new-user-banner__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_single-search-result__"]=
+WINVAR window["__single-search-result__PROPS"]=
+WINVAR window["__bic-seo__PROPS"]=
+WINVAR window["__search-seo-info-text__PROPS"]=
+WINVAR window["__internal-linking-seo__PROPS"]=
+WINVAR window["__PUZZLE_CONFIG_navigation__"]=
+WINVAR window["__navigation_footer__PROPS"]=
+WINVAR window.isUserHasAuthCookie =
+WINVAR window.OneTrust.geolocationResponse =
+WINVAR window.__otCookieUtils =
+WINVAR window.OptanonWrapper =
+WINVAR window.OneTrust =
+WINVAR window.__otHandleNavigateClick =
+CTX0 ındadır. Atkı, bere veya eldiven gibi aksesuarlar hem soğuktan korumada hem de şık bir görünüm sağlamada çok yardımcı olabilir. Aksesuar ya da giysi kombinleri yaparken kontrast renkleri harmanlayabilirsiniz. Soğuk havalarda katmanlı giyim yaparak hem sıcak kalabilir hem de şık görünebilirsiniz. Örneğin, bir gömlek veya kazak altına ince bir tişört giyebilir ve üzerine montunuzu ekleyebilirsiniz."       }     }   ] } </script><script type="application/ld+json"> {  "@context": "https://schema.org",  "@type": "ItemList",  "url": "https://www.trendyol.com/mont-x-c118",  "name": "Mont Trendyol'da! 🧡",  "description": "Trendyol'da Mont keşfet! 🛍️ Tek tıkla hemen al, kolay iade ve güvenli ödeme 💫",  "numberOfItems": "62234",  "itemListElement": [   {    "@type": "ListItem",    "position": 1,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/pull-bear/dik-yaka-sisme-mont-p-1193962172",     "name": "Pull & Bear Dik yaka şişme mont",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty1951/prod/QC_PREP/20260831/13/be73fba8-2236-3140-bf54-d1016a44bab0/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1952/prod/QC_PREP/20260831/13/1aace05c-e18c-3ccf-94ba-a295ec21f1fc/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1950/prod/QC_PREP/20260831/13/fa69bc45-b898-3efb-adce-605ecd2feba6/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1951/prod/QC_PREP/20260831/13/e9174766-2c9f-391b-90b7-85cba6d917ae/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1950/prod/QC_PREP/20260831/13/638deb53-20da-3812-93a5-32aeb1886d87/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1950/prod/QC_PREP/20260831/13/380cc655-880a-3f0f-a13a-4f77e84f340c/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1950/prod
+CTX1 e-605ecd2feba6/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1951/prod/QC_PREP/20260831/13/e9174766-2c9f-391b-90b7-85cba6d917ae/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1950/prod/QC_PREP/20260831/13/638deb53-20da-3812-93a5-32aeb1886d87/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1950/prod/QC_PREP/20260831/13/380cc655-880a-3f0f-a13a-4f77e84f340c/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1950/prod/QC_PREP/20260831/13/bf55b03c-92d1-38fe-9c45-b5abbc905364/1_org_zoom.jpg"     ],     "description": "Pull & Bear Dik yaka şişme mont yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "1193962172",     "color": "",     "brand": {      "@type": "Brand",      "name": "Pull & Bear"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/pull-bear/dik-yaka-sisme-mont-p-1193962172",      "priceCurrency": "TRY",      "price": "1090.00",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       
+CTX2       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       },       "deliveryTime": {        "@type": "ShippingDeliveryTime",        "businessDays": {         "@type": "OpeningHoursSpecification",         "dayOfWeek": [          "https://schema.org/Monday",          "https://schema.org/Tuesday",          "https://schema.org/Wednesday",          "https://schema.org/Thursday",          "https://schema.org/Friday",          "https://schema.org/Saturday",          "https://schema.org/Sunday"         ]        }       }      },      "availability": "https://schema.org/InStock"     }    }   },   {    "@type": "ListItem",    "position": 2,    "item": {     "@type": "Product",     "url": "https://www.trendyol.com/bershka/kapusonlu-sisme-mont-p-1183657500",     "name": "Bershka Kapüşonlu şişme mont",     "image": [      "https://cdn.dsmcdn.com/mnresize/400/-/ty1958/prod/QC_ENRICHMENT/20260914/15/c7ab8848-16b7-34d3-b1f7-91cef1de6b96/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1958/prod/QC_ENRICHMENT/20260914/15/0dbb401d-9974-39c2-b587-86d534cfdb23/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1958/prod/QC_ENRICHMENT/20260914/15/a213e6eb-d0d8-3915-b065-6f63c87563b7/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1957/prod/QC_ENRICHMENT/20260914/15/291aaad8-7db9-36d1-b289-17f235b3be49/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1958/prod/QC_ENRICHMENT/20260914/15/6f0a1564-213c-3a91-a233-26cc762527c3/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1957/prod/QC_ENRICHMENT/20260914/15/b97a3841-0bbd-3b20-9883-68160d40d51f/1_org_zoom.jpg"     ],     "description
+CTX3 _org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1958/prod/QC_ENRICHMENT/20260914/15/a213e6eb-d0d8-3915-b065-6f63c87563b7/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1957/prod/QC_ENRICHMENT/20260914/15/291aaad8-7db9-36d1-b289-17f235b3be49/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1958/prod/QC_ENRICHMENT/20260914/15/6f0a1564-213c-3a91-a233-26cc762527c3/1_org_zoom.jpg",      "https://cdn.dsmcdn.com/mnresize/400/-/ty1957/prod/QC_ENRICHMENT/20260914/15/b97a3841-0bbd-3b20-9883-68160d40d51f/1_org_zoom.jpg"     ],     "description": "Bershka Kapüşonlu şişme mont yorumlarını inceleyin, Trendyol'a özel indirimli fiyata satın alın.",     "sku": "1183657500",     "color": "",     "brand": {      "@type": "Brand",      "name": "Bershka"     },     "offers": {      "@type": "Offer",      "url": "https://www.trendyol.com/bershka/kapusonlu-sisme-mont-p-1183657500",      "priceCurrency": "TRY",      "price": "1390.00",      "itemCondition": "https://schema.org/NewCondition",      "hasMerchantReturnPolicy": {       "@type": "MerchantReturnPolicy",       "applicableCountry": "TR",       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",       "merchantReturnDays": 15,       "returnMethod": [        "https://schema.org/ReturnAtKiosk",        "https://schema.org/ReturnByMail"       ],       "merchantReturnLink": "https://www.trendyol.com/yardim",       "returnFees": "https://schema.org/FreeReturn"      },      "shippingDetails": {       "@context": "https://schema.org/",       "@type": "OfferShippingDetails",       "shippingRate": {        "@type": "MonetaryAmount",        "value": "49.99",        "currency": "TRY"       },       "shippingDestination": {        "@type": "DefinedRegion",        "addressCountry": "TR"       
